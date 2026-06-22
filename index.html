@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev-Folio | Sri Pranvitha</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <span class="brand-bracket">&lt;</span>DevFolio<span class="brand-bracket">/&gt;</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="hero" class="hero-section d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-12 col-md-7 order-2 order-md-1">
+        <p class="hero-greeting">Hello, World! 👋</p>
+        <h1 class="hero-title">I'm <span class="text-accent">Sri Pranvitha</span></h1>
+        <h2 class="hero-subtitle">Full Stack Web Developer</h2>
+        <p class="hero-desc">
+          B.Tech CSE student at KITS Warangal. I build clean, scalable,
+          and user-friendly web applications. Passionate about Java,
+          React, and solving real-world problems through code.
+        </p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#contact" class="btn btn-primary-custom">Hire Me</a>
+          <a href="#projects" class="btn btn-outline-custom">View Projects</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-5 order-1 order-md-2 text-center mb-4 mb-md-0">
+        <div class="hero-avatar-wrap">
+          <div class="hero-avatar">
+            <i class="bi bi-person-circle"></i>
+          </div>
+          <div class="hero-badge badge-java">Java</div>
+          <div class="hero-badge badge-react">React</div>
+          <div class="hero-badge badge-node">Node.js</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS SECTION ===== -->
+<section id="skills" class="section-padding">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">What I Know</span>
+      <h2 class="section-title">My <span class="text-accent">Tech Stack</span></h2>
+      <p class="section-subtitle">Core technologies I use to build modern web applications</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#f8981d22;">
+            <i class="bi bi-cup-hot-fill" style="color:#f8981d;"></i>
+          </div>
+          <h5 class="skill-name">Java</h5>
+          <p class="skill-desc">OOP, data structures, algorithms, JDBC, and enterprise-level application design.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:88%; background:#f8981d;"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#e3400022;">
+            <i class="bi bi-filetype-html" style="color:#e34000;"></i>
+          </div>
+          <h5 class="skill-name">HTML5 & CSS3</h5>
+          <p class="skill-desc">Semantic markup, Flexbox, Grid, animations, and responsive design principles.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:92%; background:#e34000;"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#61dafb22;">
+            <i class="bi bi-braces" style="color:#61dafb;"></i>
+          </div>
+          <h5 class="skill-name">React.js</h5>
+          <p class="skill-desc">Components, hooks (useState, useEffect), routing, and state management.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:80%; background:#61dafb;"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#f7df1e22;">
+            <i class="bi bi-filetype-js" style="color:#f7df1e;"></i>
+          </div>
+          <h5 class="skill-name">JavaScript</h5>
+          <p class="skill-desc">ES6+, async/await, DOM manipulation, event handling and modern JS patterns.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:82%; background:#f7df1e;"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#3c873a22;">
+            <i class="bi bi-server" style="color:#3c873a;"></i>
+          </div>
+          <h5 class="skill-name">Node.js & Express</h5>
+          <p class="skill-desc">RESTful API development, middleware, CORS, and server-side logic.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:75%; background:#3c873a;"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="skill-card">
+          <div class="skill-icon-wrap" style="background:#7952b322;">
+            <i class="bi bi-bootstrap" style="color:#7952b3;"></i>
+          </div>
+          <h5 class="skill-name">Bootstrap & Git</h5>
+          <p class="skill-desc">Responsive UI frameworks, version control workflows, branching, and GitHub.</p>
+          <div class="skill-level"><div class="skill-bar" style="width:90%; background:#7952b3;"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS SECTION ===== -->
+<section id="projects" class="section-padding projects-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Featured <span class="text-accent">Projects</span></h2>
+      <p class="section-subtitle">Things I've actually built</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6">
+        <div class="project-card">
+          <div class="project-tag">Full Stack</div>
+          <h5 class="project-title">Quick Notes App</h5>
+          <p class="project-desc">
+            A full-stack notes application with a Node.js/Express REST API
+            and Next.js 13 frontend. Supports create, view, and delete operations.
+          </p>
+          <div class="project-techs">
+            <span>Node.js</span><span>Express</span><span>Next.js</span><span>React</span>
+          </div>
+          <a href="https://github.com/yourusername/quick-notes-app" target="_blank" class="project-link">
+            <i class="bi bi-github me-1"></i>View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="project-card">
+          <div class="project-tag">Full Stack</div>
+          <h5 class="project-title">HouseFinder</h5>
+          <p class="project-desc">
+            A rental property search app with Java/JDBC/MySQL backend,
+            Apache Tomcat server, and Google Maps API integration.
+          </p>
+          <div class="project-techs">
+            <span>Java</span><span>JDBC</span><span>MySQL</span><span>Tomcat</span>
+          </div>
+          <a href="https://github.com/yourusername/RentalHouse" target="_blank" class="project-link">
+            <i class="bi bi-github me-1"></i>View on GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section id="contact" class="section-padding">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title">Contact <span class="text-accent">Me</span></h2>
+      <p class="section-subtitle">Have a project or opportunity? Let's talk!</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-7">
+        <div class="contact-card">
+          <form id="contactForm" novalidate>
+
+            <div class="mb-4">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control custom-input"
+                id="name" placeholder="Your name" />
+              <div class="error-msg" id="nameError">Please enter your name.</div>
+            </div>
+
+            <div class="mb-4">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control custom-input"
+                id="email" placeholder="your@email.com" />
+              <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+            </div>
+
+            <div class="mb-4">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control custom-input" id="message"
+                rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+              <div class="error-msg" id="messageError">Message must be at least 10 characters.</div>
+            </div>
+
+            <div id="successMsg" class="success-msg d-none">
+              <i class="bi bi-check-circle-fill me-2"></i>Message sent successfully! I'll get back to you soon.
+            </div>
+
+            <button type="submit" class="btn btn-primary-custom w-100">
+              Send Message <i class="bi bi-send ms-2"></i>
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-6 text-center text-md-start mb-3 mb-md-0">
+        <p class="footer-copy">&copy; 2025 Sri Pranvitha Chunchula. All rights reserved.</p>
+      </div>
+      <div class="col-12 col-md-6 text-center text-md-end">
+        <a href="https://github.com/yourusername" target="_blank" class="footer-social"><i class="bi bi-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" class="footer-social"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:your@email.com" class="footer-social"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
